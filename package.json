@@ -1,0 +1,37 @@
+{
+  "name": "rollup-devtools",
+  "version": "0.1.0",
+  "description": "Standalone tool for rollup chain health and economics monitoring",
+  "main": "index.js",
+  "bin": {
+    "rollup": "./bin/rollup.js"
+  },
+  "scripts": {
+    "start": "node bin/rollup.js",
+    "dev": "node --watch bin/rollup.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "rollup",
+    "blockchain",
+    "monitoring",
+    "cli"
+  ],
+  "author": "Alchemy",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "commander": "^11.1.0",
+    "dayjs": "^1.11.13",
+    "dotenv": "^17.2.1",
+    "ethers": "^6.8.0",
+    "lodash": "^4.17.21",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "jest": "^29.7.0"
+  }
+}
